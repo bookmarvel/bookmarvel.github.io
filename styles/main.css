@@ -19,22 +19,23 @@
 
 /* overall page layouts */
 
-body {
-    position: relative;
-    min-height: 100vh;
+.page-header {
+    text-align: center;
+    padding: 10px;
 }
-
 
 #page-content {
     padding-top: 3rem;       /* nav bar height */
     padding-bottom: 4rem;    /* footer height */
-    padding-left: 10px;
-    padding-right: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-size: 20px;
 }
 
 
-footer {
-    position: absolute;
+.footer {
+    position: fixed;
+    left: 0;
     bottom: 0;
     width: 100%;
     height: 4rem;            /* footer height */
@@ -61,8 +62,9 @@ nav {
     align-items: center;
     background-color: var(--dartmouth-green);
     /* padding: 0 10px;   */
-    position: absolute;
+    position: fixed;
     top: 0; 
+    left: 0;
     /* height: 3rem; */
     width: 100%; 
     z-index: 10; 
@@ -72,6 +74,7 @@ nav {
 nav a {                         /* <a> in <nav> */
     color: #FFF;
     padding: 25px 18px;
+    border: 1px solid var(--british-racing-green);
     text-decoration: none;
     flex-grow: 1; 
     text-align: center; 
