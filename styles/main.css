@@ -4,15 +4,17 @@
 
 /* all */
 :root {
-  /* color palette generated using coolors.co */
-  --pistachio: #8dc185ff;
-  --british-racing-green: #003e1fff; /* can use for text */
-  --dartmouth-green: #006633ff;
-  --jade: #5ba66fff;
-  --sea-green: #388053ff;
-  --ghost-white: #f8f4f9ff;
-  --marian-blue: #364981ff;
-  --air-force-blue: #5f88abff;
+  /* color palette created using coolors.co */
+  --pistachio: #8dc185;
+  --british-racing-green: #003e1f; /* can use for text */
+  --dartmouth-green: #006633;
+  --jade: #5ba66f;
+  --sea-green: #388053;
+  --ghost-white: #f8f4f9;
+  --twilight-indigo: #121c3c;
+  --marian-blue: #364981;
+  --air-force-blue: #5f88ab;
+  --powder-blue: #8fafcc;
 }
 
 /* overall page layouts */
@@ -36,10 +38,7 @@
   bottom: 0;
   width: 100%;
   height: 4rem; /* footer height */
-  background-color: var(--air-force-blue);
-}
-
-#footer-content {
+  background-color: var(--powder-blue);
   padding: 8px 10px;
 }
 
@@ -111,4 +110,8 @@ div.gallery img {
 div.desc {
   padding: 15px;
   text-align: center;
+}
+
+a {
+  color: #000;
 }
