@@ -9,6 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>textile crafts - bookmarvel.github.io</title>
     <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/textile-crafts.css" />
     <script defer src="index.js" charset="utf-8"></script>
   </head>
 
@@ -22,7 +23,37 @@
     <!-- end row-->
 
     <div id="page-content">
-      <h1>Hello World (again again)</h1>
+      <!-- Filter buttons -->
+      <!-- Adapted from https://www.w3schools.com/howto/howto_js_filter_elements.asp -->
+      <div id="myBtnContainer">
+        <button class="btn active" onclick="filterSelection('all')">
+          Show all
+        </button>
+        <button class="btn" onclick="filterSelection('cars')">Cars</button>
+        <button class="btn" onclick="filterSelection('animals')">
+          Animals
+        </button>
+        <button class="btn" onclick="filterSelection('fruits')">Fruits</button>
+        <button class="btn" onclick="filterSelection('colors')">Colors</button>
+      </div>
+
+      <!-- The filterable elements. Note that some have multiple class names (this can be used if they belong to multiple categories) -->
+      <div class="container">
+        <div class="filterDiv cars">BMW</div>
+        <div class="filterDiv colors fruits">Orange</div>
+        <div class="filterDiv cars">Volvo</div>
+        <div class="filterDiv colors">Red</div>
+        <div class="filterDiv cars">Ford</div>
+        <div class="filterDiv colors">Blue</div>
+        <div class="filterDiv animals">Cat</div>
+        <div class="filterDiv animals">Dog</div>
+        <div class="filterDiv fruits">Melon</div>
+        <div class="filterDiv fruits animals">Kiwi</div>
+        <div class="filterDiv fruits">Banana</div>
+        <div class="filterDiv fruits">Lemon</div>
+        <div class="filterDiv animals">Cow</div>
+      </div>
+
       <p>This is yet another test page on my website</p>
       <p>
         It will eventually display examples of my textile art projects
@@ -36,11 +67,29 @@
           <img
             src="images/temp-crochet-img.jpeg"
             alt="An picture of an in-progress crochet square with pink yarn and a crochet hook with a wooden handle."
-            width="600"
-            height="400"
+            width="310"
+            height="300"
           />
         </a>
         <div class="desc">A sample image (not actually mine)</div>
+      </div>
+
+      <div>
+        <p>
+          This is a bunch of sample text to see why the page isn't scrolling
+        </p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
+        <p>Some text some text some text some text.</p>
       </div>
     </div>
     <!-- end page content-->
