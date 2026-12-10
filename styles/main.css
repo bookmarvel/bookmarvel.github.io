@@ -21,14 +21,15 @@
 
 .page-header {
   text-align: center;
-  padding: 10px;
 }
 
 #page-content {
-  padding-top: 3rem; /* nav bar height */
+  padding-top: 3.6rem; /* nav bar height */
   padding-bottom: 4rem; /* footer height */
   padding-left: 20px;
   padding-right: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
   font-size: 20px;
 }
 
@@ -37,26 +38,21 @@
   left: 0;
   bottom: 0;
   width: 100%;
-  height: 4rem; /* footer height */
+  height: 3.2rem; /* footer height */
   background-color: var(--powder-blue);
   padding: 8px 10px;
-}
-
-/* row */
-.row {
-  /* class="row" */
-  display: flex;
-  flex-wrap: wrap;
 }
 
 /* navigation bar */
 /* I don't know where I got this from */
 nav {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-around;
   align-items: center;
   background-color: var(--dartmouth-green);
   /* padding: 0 10px;   */
+  /* margin-bottom: 3rem; */
   position: fixed;
   top: 0;
   left: 0;
@@ -68,7 +64,8 @@ nav {
 nav a {
   /* <a> in <nav> */
   color: #fff;
-  padding: 25px 18px;
+  font-size: 1.2rem;
+  padding: 1rem;
   border: 1px solid var(--british-racing-green);
   text-decoration: none;
   flex-grow: 1;
@@ -86,30 +83,6 @@ nav a:hover {
   /* <a> in <nav> when a hover happens*/
   background-color: var(--sea-green);
   color: #fff;
-}
-
-/* photo gallery */
-/* adapted from www.w3schools.com/css/css_image_gallery.asp */
-
-div.gallery {
-  margin: 5px;
-  border: 1px solid #ccc;
-  float: left;
-  width: 180px;
-}
-
-div.gallery:hover {
-  border: 1px solid #777;
-}
-
-div.gallery img {
-  width: 100%;
-  height: auto;
-}
-
-div.desc {
-  padding: 15px;
-  text-align: center;
 }
 
 a {
